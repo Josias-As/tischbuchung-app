@@ -1,5 +1,7 @@
 # Tischbuchungs-App (Desktop + Handy)
 
+> **Claude-Code-Sitzung ohne Projektanweisung?** Deine Anweisung steht in `Josias-As/Universal` → [`claude-code/ANWEISUNG.md`](https://github.com/Josias-As/Universal/blob/main/claude-code/ANWEISUNG.md). Zuerst alle fünf Repos verbinden: `Universal`, `Rundgang-DEV-More-App-reverse-engeneering`, `tischbuchung-app`, `lieferantenreklas-planung`, `IMS-werkzeuge` (alle unter `Josias-As`).
+
 Power-Apps-Canvas-Apps für Technoform als Ersatz für GoBright (live seit 14.10.2026): Tische buchen, für andere buchen, einchecken, Grundriss OG/UG, Serienbuchungen.
 - **Desktop:** App „Tischbuchung“ (1366 × 768), App-ID beginnt mit `d247d18b`. Nicht verwechseln mit den Klonen „App“ und „App – Kopie“.
 - **Handy:** App „Tischbuchung Handy“, gleiche Listen.
