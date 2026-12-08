@@ -1,5 +1,10 @@
 # CLAUDE.md – Tischbuchungs-App (Power Apps Canvas, SharePoint)
 
+> **Verbund (zuerst lesen):** Dieses Repo gehört zu Josias' Claude-Verbund. Wissenszentrale ist `Josias-As/Universal`.
+> Claude-Code-Sitzung → `Universal/claude-code/START.md`. claude.ai-Chat → `Universal/START_HIER.md`. Zweitkonto → `Universal/vorlagen/STARTPROMPT_ZWEITKONTO.md`.
+> Fehlt `Universal` im Arbeitsordner: `add_repo` Josias-As/Universal (push) oder `git clone https://github.com/Josias-As/Universal.git`.
+> Vor jeder Fehlersuche `Universal/wissen/PROBLEME.md` lesen, nach jeder Lösung dort eintragen. Stand: `Universal/projekte/tischbuchung/STATUS.md`. Wer baut gerade: `Universal/register/CHATS.md`.
+
 Stand: 07.10.2026 (Sitzung Claude Code im Cloud-Repo `tischbuchung-app`). Löst die `CLAUDE.md` aus `quellen/2026-10-07_ClaudeCode_Paket/` ab (bleibt als alte Fassung erhalten). Kennzeichnung: **belegt** (Export/Dokument), **gemessen** (Monitor/Test), **geschlussfolgert**, **UNSICHER**.
 
 ## 1. Rahmen
